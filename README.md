@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Car Rental Management System project cover" width="100%">
+</div>
+
 # Car Rental Management System
 
 **Academic Java project | Rental workflows, desktop interfaces and JDBC**
